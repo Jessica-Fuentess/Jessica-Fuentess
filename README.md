@@ -78,6 +78,32 @@ Uma empresa com 60 projetos e R$ 305 mi de carteira, onde cada gerente usa uma f
 
 ---
 
+## 👥 Projeto autoral: Fornalle · Central de Pessoas
+
+**De uma planilha de RH a um painel de decisão, em Python (pandas e Flask)**
+
+Numa fábrica com cerca de 80 pessoas, os dados de RH ficavam em abas soltas de uma planilha. Responder "quanto devemos de férias?" ou "por que estamos perdendo gente?" exigia cruzar tudo à mão. Criei um sistema que lê a própria planilha, aplica as regras de negócio em Python e mostra o resultado em telas claras para o RH e para os gestores.
+
+<table>
+<tr>
+<td align="center"><b>R$ 35,9 mil</b><br>em férias vencidas<br>já devidas</td>
+<td align="center"><b>9 de 17</b><br>saídas foram para<br>propostas de concorrentes</td>
+<td align="center"><b>15</b><br>pessoas ativas com o<br>perfil de quem saiu</td>
+<td align="center"><b>47</b><br>testes automáticos<br>no GitHub Actions</td>
+</tr>
+</table>
+
+- Regras de negócio em pandas (férias vencidas, risco de saída, custo de promoção com encargos) e 6 conferências de qualidade dos dados. Uma delas achou uma pessoa marcada como "Ativo" com desligamento registrado.
+- Achado no Comercial: uma meta inalcançável explica 4 de 5 saídas, todas no mesmo cargo e equipe.
+- Simulador de promoções: quem promover primeiro com o orçamento disponível (promover as 22 pessoas em risco custaria R$ 32,1 mil/mês com encargos; R$ 6.000/mês cobre as 6 primeiras).
+- Grava de volta no Excel com segurança: confere se o arquivo está fechado, faz cópia de backup e registra cada mudança numa aba de histórico.
+
+<sub>Empresa, pessoas e números fictícios. Problema, regras e validação definidos por mim, com desenvolvimento assistido pelo Claude Code.</sub>
+
+👉 [Ver o projeto](https://github.com/Jessica-Fuentess/Sistema_Fornalle)
+
+---
+
 ## 🤖 IA no meu trabalho com dados
 
 **Na análise**
@@ -151,6 +177,7 @@ Também tenho projetos front-end (HTML, CSS e JavaScript): [Site-Barbearia](http
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
