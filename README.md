@@ -18,11 +18,9 @@
 
 ## Sobre mim
 
-Sou Analista de Dados e BI. Transformo dados operacionais em indicadores, dashboards e análises que reduzem custos e aceleram decisões.
+Analista de Dados e BI com 18 anos em Comércio Exterior, Logística e Operações, os últimos como Analista de Comex Sênior. Foi lá que comecei a resolver problemas com dados, por isso começo pela pergunta de negócio, não pela ferramenta.
 
-Passei 18 anos em Comércio Exterior, Logística e Operações em multinacionais, os últimos como Analista de Comex Sênior. Foi lá que comecei a resolver problemas com dados: dashboard de free time de contêiner, controle de vencimentos e custo de frete por rota e transportadora. Por isso começo pela pergunta de negócio, não pela ferramenta.
-
-Sou formada em **Análise e Desenvolvimento de Sistemas** e uso no dia a dia **SQL, Power BI, Excel e Python**: modelagem em estrela, publicação no Power BI Service com RLS e automações com **Power Automate, Power Apps e VBA**. Uso **IA generativa** (Copilot e Claude) para acelerar análises e, como diferencial, aplico **IA a dados** e construo meus próprios pipelines no **Databricks**.
+Formada em **Análise e Desenvolvimento de Sistemas**, uso no dia a dia **SQL, Power BI, Excel e Python**, aplico **IA a dados** e construo meus próprios pipelines no **Databricks**.
 
 ---
 
@@ -62,16 +60,9 @@ Planilha de RH transformada em painel de decisão: férias vencidas, por que as 
 
 ## 🤖 IA no meu trabalho com dados
 
-**Na análise**
-- IA generativa (Microsoft Copilot e Claude) no dia a dia para acelerar análises, fórmulas e automações.
-- LLM classificando e extraindo campos de texto livre direto em SQL, com controle de custo: no Farol, a IA processa só os 163 status que precisavam dela. O resto é resolvido por regra e palavra-chave.
-- Agentes de perguntas em linguagem natural (Genie) sobre métricas governadas. Antes de liberar, testo o agente contra perguntas com resposta conhecida: 20 de 20 no Farol.
-- Chatbot com histórico de contexto e engenharia de prompt (Python, Streamlit e OpenAI API).
-
-**No desenvolvimento**
-- Claude Code no VS Code junto com a Databricks CLI. Trabalho em etapas curtas: cada etapa só começa depois de conferir os números da anterior contra valores de referência.
-- `CLAUDE.md` versionado no repositório, com regras de negócio, modelo de dados, convenções e armadilhas já resolvidas. Serve de contexto para a IA e de documentação para quem chegar depois.
-- Revisão do que a IA gera. Exemplo: o app marcava como "melancia" projetos que não eram. A causa: o warehouse devolve booleano como o texto `"false"`, e em JavaScript texto não vazio é verdadeiro. Corrigi e registrei a armadilha no `CLAUDE.md`.
+- **IA só onde compensa:** LLM classificando texto livre direto em SQL, com regras simples resolvendo o resto para controlar o custo.
+- **Agente testado antes de liberar:** perguntas em linguagem natural (Genie) validadas contra respostas conhecidas.
+- **Reviso o que a IA gera:** no Farol, o app marcava como "melancia" projetos que não eram. A causa: o warehouse devolve booleano como o texto `"false"`, e em JavaScript texto não vazio é verdadeiro. Corrigi e registrei a armadilha no `CLAUDE.md` do projeto.
 
 ---
 
@@ -84,18 +75,25 @@ Planilha de RH transformada em painel de decisão: férias vencidas, por que as 
 | [Dashboard de Produção](https://github.com/Jessica-Fuentess/Production_Dashboard) | Qualidade, disponibilidade e produtividade | Power BI · DAX · Power Query |
 | [Dashboard de Vendas](https://github.com/Jessica-Fuentess/Sales_Dashboard) | Receita por período, marca e continente | Power BI · Power Query |
 | [Análise em SQL](https://github.com/Jessica-Fuentess/SQL_Data_Analysis) | Modelagem relacional, JOINs, subqueries e views | MySQL · SQL Server |
+
+<details>
+<summary><b>Projetos de estudo em Python</b> (clique para abrir)</summary>
+<br>
+
+| Projeto | O que mostra | Tecnologias |
+|---|---|---|
 | [Análise de Churn](https://github.com/Jessica-Fuentess/Data_Analytics_Python) | Fatores de cancelamento de clientes | Python · Pandas · Plotly |
 | [Score de Crédito](https://github.com/Jessica-Fuentess/Credit_Score_Classification) | Classificação com Random Forest e KNN | Python · Scikit-learn |
 | [Chatbot com IA](https://github.com/Jessica-Fuentess/AI_Chatbot_Python) | Chat com contexto e engenharia de prompt | Python · Streamlit · OpenAI API |
 | [Automação de Cadastro](https://github.com/Jessica-Fuentess/Process_Automation_Python) | Cadastro de produtos automatizado a partir de CSV | Python · Pandas · PyAutoGUI |
+
+</details>
 
 ---
 
 ## 🏗 Diferencial: engenharia de dados
 
 **[E-commerce Lakehouse](https://github.com/Jessica-Fuentess/Projeto_Ecommerce_Databricks):** pipeline ponta a ponta no Databricks com arquitetura Medallion em PySpark e Delta Lake. Ingestão parametrizada de 4 CSVs, regras de negócio na silver e 6 tabelas gold (vendas, produtos, segmentação de clientes VIP/TOP_TIER/REGULAR, preços da concorrência e qualidade de dados). Orquestrado com Databricks Jobs, versionado com Asset Bundles, governado no Unity Catalog, com testes de schema e regras de negócio. Entrega em dashboard AI/BI e Genie.
-
-Também tenho projetos front-end (HTML, CSS e JavaScript): [Site-Barbearia](https://github.com/Jessica-Fuentess/Site-Barbearia), [Previsao-do-tempo](https://github.com/Jessica-Fuentess/Previsao-do-tempo), [Site-android](https://github.com/Jessica-Fuentess/Site-android) e [Projeto-Login](https://github.com/Jessica-Fuentess/Projeto-Login).
 
 ---
 
@@ -150,16 +148,10 @@ Também tenho projetos front-end (HTML, CSS e JavaScript): [Site-Barbearia](http
 ![Asset Bundles](https://img.shields.io/badge/Asset%20Bundles%20(IaC)-1B3139?style=flat)
 ![S3](https://img.shields.io/badge/-S3%20%C2%B7%20boto3-569A31?style=flat&logo=amazons3&logoColor=white)
 
-**Desenvolvimento e ferramentas**
+**Ferramentas**
 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![SAP](https://img.shields.io/badge/-SAP-0FAAFF?style=flat&logo=sap&logoColor=white)
 
 ---
