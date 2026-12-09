@@ -38,67 +38,23 @@ Sou formada em **Análise e Desenvolvimento de Sistemas** e uso no dia a dia **S
 
 ---
 
-## 🚦 Projeto em destaque: Projeto Farol
+## Projetos em destaque
 
-**Análise de uma carteira de 60 projetos: KPIs de prazo e custo, dashboard executivo e agente de IA**
+### 🚦 Projeto Farol · Databricks + IA
 
-Uma empresa com 60 projetos e R$ 305 mi de carteira, onde cada gerente usa uma ferramenta (Excel, ClickUp ou MS Project) e pinta o próprio farol. Integrei as três fontes, defini os indicadores e montei o dashboard que responde às perguntas da diretoria: o que está atrasado, quanto isso vai custar, onde tem gente parada e o que vai dar errado no próximo mês.
+Carteira de 60 projetos espalhada em Excel, ClickUp e MS Project, integrada num modelo só, com KPIs de prazo e custo (SPI, CPI, EAC) e dashboard executivo.
 
-<table>
-<tr>
-<td align="center"><b>17 de 41</b><br>projetos em andamento<br>sinalizados em risco</td>
-<td align="center"><b>R$ 6,47 mi</b><br>de estouro previsto<br>identificado</td>
-<td align="center"><b>4 🍉</b><br>projetos verdes no status<br>e vermelhos no número</td>
-<td align="center"><b>4.917</b><br>tarefas de 3 ferramentas<br>num modelo só</td>
-</tr>
-<tr>
-<td align="center"><b>163</b><br>status semanais<br>classificados por LLM</td>
-<td align="center"><b>20/20</b><br>no teste de validação<br>do agente de IA</td>
-<td align="center"><b>R$ 0</b><br>perdidos na limpeza de<br>18 tipos de sujeira</td>
-<td align="center"><b>~4 min</b><br>de atualização ponta a ponta,<br>toda semana</td>
-</tr>
-</table>
-
-**Análise e BI**
-- KPIs de Gestão por Valor Agregado (SPI, CPI, EAC, estouro previsto e margem) por projeto e por semana, calculados das tarefas, não do farol do gerente.
-- Dashboard executivo com as páginas Portfólio, Pessoas e Fornecedores, e métricas governadas (cada fórmula definida num lugar só).
-- O que os dados mostraram: 2 SREs com ~5% de uso enquanto um projeto crítico ficou 12 semanas travado por falta de SRE, e todas as entregas atrasadas vinham de um único fornecedor, cadastrado com 4 grafias diferentes.
-
-**IA aplicada**
-- LLM (`ai_classify` e `ai_extract`) transforma o texto livre do status semanal em causa do bloqueio, quem destrava e dias de impacto. A IA roda só onde compensa.
-- Agente de IA (Genie) que responde em português, validado com 20 perguntas de resposta conhecida.
-- App em React com um simulador: vale a pena mover uma pessoa ociosa para um projeto travado?
-
-**Engenharia (por baixo)**
-- Ingestão de data lake (S3) com Python, arquitetura medalhão em SQL no Databricks, 5 camadas de qualidade de dados e tudo como código (Asset Bundles).
+**17 projetos em risco · R$ 6,47 mi de estouro previsto · LLM em 163 status semanais · agente de IA validado 20/20**
 
 <sub>Dados sintéticos. Case da imersão Jornada de Dados, refeito e adaptado por mim.</sub>
 
 👉 [Ver o projeto](https://github.com/Jessica-Fuentess/farol_projeto)
 
----
+### 👥 Fornalle · Central de Pessoas · Python (projeto autoral)
 
-## 👥 Projeto autoral: Fornalle · Central de Pessoas
+Planilha de RH transformada em painel de decisão: férias vencidas, por que as pessoas saem e quem promover com o orçamento disponível.
 
-**De uma planilha de RH a um painel de decisão, em Python (pandas e Flask)**
-
-Numa fábrica com cerca de 80 pessoas, os dados de RH ficavam em abas soltas de uma planilha. Responder "quanto devemos de férias?" ou "por que estamos perdendo gente?" exigia cruzar tudo à mão. Criei um sistema que lê a própria planilha, aplica as regras de negócio em Python e mostra o resultado em telas claras para o RH e para os gestores.
-
-<table>
-<tr>
-<td align="center"><b>R$ 35,9 mil</b><br>em férias vencidas<br>já devidas</td>
-<td align="center"><b>9 de 17</b><br>saídas foram para<br>propostas de concorrentes</td>
-<td align="center"><b>15</b><br>pessoas ativas com o<br>perfil de quem saiu</td>
-<td align="center"><b>47</b><br>testes automáticos<br>no GitHub Actions</td>
-</tr>
-</table>
-
-- Regras de negócio em pandas (férias vencidas, risco de saída, custo de promoção com encargos) e 6 conferências de qualidade dos dados. Uma delas achou uma pessoa marcada como "Ativo" com desligamento registrado.
-- Achado no Comercial: uma meta inalcançável explica 4 de 5 saídas, todas no mesmo cargo e equipe.
-- Simulador de promoções: quem promover primeiro com o orçamento disponível (promover as 22 pessoas em risco custaria R$ 32,1 mil/mês com encargos; R$ 6.000/mês cobre as 6 primeiras).
-- Grava de volta no Excel com segurança: confere se o arquivo está fechado, faz cópia de backup e registra cada mudança numa aba de histórico.
-
-<sub>Empresa, pessoas e números fictícios. Problema, regras e validação definidos por mim, com desenvolvimento assistido pelo Claude Code.</sub>
+**R$ 35,9 mil em férias vencidas · 15 pessoas em risco de saída · 47 testes automáticos**
 
 👉 [Ver o projeto](https://github.com/Jessica-Fuentess/Sistema_Fornalle)
 
